@@ -4,5 +4,6 @@
 
 As of 2/26/2026, I've only mapped the stock enclosure to design around.
 
-<img width="1462" height="1458" alt="image" src="https://github.com/user-attachments/assets/38e7df77-4163-4b7c-8de5-b42c3447933d" />
+<img width="806" height="727" alt="image" src="https://github.com/user-attachments/assets/154d2385-f12f-4f83-aaa8-49cf3b53fd85" />
+
 
